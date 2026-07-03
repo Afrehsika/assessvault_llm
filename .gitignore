@@ -1,0 +1,7 @@
+# Ignore the downloaded AI models (too large for GitHub)
+Qwen2.5-Math-1.5B-local/
+*.gguf
+
+# Ignore Python caches
+__pycache__/
+*.pyc
